@@ -1,125 +1,167 @@
-📡 Projet Réseau — DHCP, DNS, HTTP & Mail (Cisco Packet Tracer)
-🎯 Description du projet
+<div align="center">
 
-Ce projet simule une architecture réseau complète réalisée avec Cisco Packet Tracer, intégrant plusieurs services réseau essentiels :
+# 📡🌐 Projet Réseau — DHCP | DNS | HTTP | MAIL
 
-DHCP (attribution automatique des adresses IP)
-DNS (résolution de noms de domaine)
-HTTP (serveur web)
-MAIL (serveur de messagerie ajouté)
-Routage entre réseaux locaux (LAN)
+### 🔥 Simulation complète d’un réseau multi-services avec Cisco Packet Tracer
 
-L’objectif est de comprendre le fonctionnement et l’interaction des services réseau dans une infrastructure client/serveur.
+<img src="https://img.shields.io/badge/Status-Completed-brightgreen?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Network-Cisco%20Packet%20Tracer-blue?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Services-DHCP%20%7C%20DNS%20%7C%20HTTP%20%7C%20MAIL-orange?style=for-the-badge"/>
 
-🛠️ Technologies utilisées
-Cisco Packet Tracer
-DHCP (Dynamic Host Configuration Protocol)
-DNS (Domain Name System)
-HTTP (Web Server)
-SMTP / POP3 (Mail Server)
-🏗️ Architecture du réseau
+</div>
 
-Le réseau est composé de :
+---
 
-📦 Serveurs
-Serveur DHCP → 10.10.10.2 / 192.168.2.2
-Serveur DNS → 10.10.10.3 / 192.168.2.3
-Serveur HTTP → 10.10.10.4 / 192.168.2.4
-Serveur MAIL → (ajouté dans le projet)
-💻 Clients
-PC0, PC1, PC2, PC3 configurés en DHCP
-🌐 Domaine DNS
+## 🎯 Objectif du projet
+
+Ce projet a pour objectif de simuler une infrastructure réseau complète en utilisant **Cisco Packet Tracer**, incluant plusieurs services essentiels :
+
+- ⚙️ Attribution automatique des adresses IP (DHCP)
+- 🌍 Résolution de noms de domaine (DNS)
+- 🌐 Hébergement de site web (HTTP)
+- 📧 Service de messagerie (MAIL - SMTP / POP3)
+- 🔀 Communication entre réseaux via routage
+
+---
+
+## 🧠 Architecture du réseau
+
+### 🖥️ Serveurs
+
+| Service | Adresse IP |
+|--------|------------|
+| DHCP | 192.168.2.2 |
+| DNS | 192.168.2.3 |
+| HTTP | 192.168.2.4 |
+| MAIL | 192.168.2.5 |
+
+---
+
+### 💻 Clients
+
+- PC0
+- PC1
+- PC2
+- PC3
+
+✔ Tous configurés en mode DHCP
+
+---
+
+## 🌐 Domaine DNS
+
+
 www.reseau_informatique.com
 www.entreprise.local
-⚙️ Configuration réalisée
-1️⃣ DHCP
-Attribution automatique des adresses IP
-Exclusion des adresses réservées
-Configuration des pools :
-LAN1 → 192.168.1.0/24
-LAN2 → 192.168.2.0/24
-Gateway :
-192.168.1.1
-192.168.2.1
-DNS configuré pour les clients
-2️⃣ DNS
-Activation du service DNS
-Création des enregistrements :
+
+
+---
+
+## ⚙️ Configuration des services
+
+---
+
+### 📡 DHCP (Dynamic Host Configuration Protocol)
+
+✔ Attribution automatique des adresses IP  
+✔ Gestion de plusieurs réseaux (LAN1 / LAN2)  
+✔ Exclusion des adresses réservées  
+
+**Pools configurés :**
+
+- LAN1 → 192.168.1.0/24  
+- LAN2 → 192.168.2.0/24  
+
+✔ Passerelle automatique  
+✔ Serveur DNS distribué automatiquement  
+
+---
+
+### 🌍 DNS (Domain Name System)
+
+✔ Résolution des noms de domaine en adresses IP  
+
+**Enregistrements configurés :**
+
+```txt
 www.entreprise.local → 192.168.2.4
 dhcp.entreprise.local → 192.168.2.2
 dns.entreprise.local → 192.168.2.3
-Test de résolution via nslookup
-3️⃣ HTTP (Web Server)
-Activation du service HTTP
-Personnalisation de la page index.html
+
+✔ Test via nslookup
+
+🌐 HTTP Server
+
+✔ Serveur web actif
+✔ Page HTML personnalisée
+
 Accès via navigateur :
+
 http://www.entreprise.local
-4️⃣ MAIL Server (ajouté)
-Configuration d’un serveur de messagerie
-Création des comptes utilisateurs
-Tests d’envoi et réception d’emails entre PC
+
+✔ Affichage du site web depuis tous les PC du réseau
+
+📧 MAIL Server
+
+✔ Configuration serveur de messagerie
+✔ Création de comptes utilisateurs
+✔ Tests d’envoi et réception d’emails
+
 Protocoles utilisés :
+
 SMTP (envoi)
 POP3 (réception)
-5️⃣ Routage
-Configuration du routeur R1 :
-Interface Fa0/0 → 192.168.2.1
-Interface Fa0/1 → 192.168.1.1
-Activation du routage entre LANs
-Vérification avec ping
-🔍 Tests réalisés
+🔀 Routage réseau
 
-✔ Attribution automatique IP (DHCP)
-✔ Résolution de noms (DNS)
-✔ Accès web via URL
+✔ Routeur R1 configuré :
+
+LAN1 → 192.168.1.1
+LAN2 → 192.168.2.1
+
+✔ Communication entre réseaux activée
+✔ Vérification par ping réussie
+
+🧪 Tests réalisés
+
+✔ Attribution automatique des IP (DHCP)
+✔ Résolution DNS (nslookup)
+✔ Accès HTTP via navigateur
+✔ Envoi et réception de mails
 ✔ Communication inter-réseaux
-✔ Envoi de mails entre clients
-✔ Analyse des requêtes DHCP (Discover / Offer / Request / Ack)
+✔ Analyse du processus DHCP (Discover → Offer → Request → Ack)
 
 📸 Captures d’écran
 
-Dossier recommandé :
+📁 Dossier recommandé :
 
 /screenshots
-
 Inclure :
-
-Topologie réseau
+Topologie réseau complète
 Configuration routeur
-DHCP working
+DHCP en fonctionnement
 DNS resolution
-Page web affichée
-Test mail
-Mode simulation Packet Tracer
-📊 Résultat attendu
+Page web HTTP
+Tests MAIL
+Simulation Packet Tracer
+📊 Résultat final
 
-Le réseau fonctionne de manière complète :
+✔ Réseau multi-services fonctionnel
+✔ Communication entre plusieurs LAN
+✔ Services DHCP / DNS / HTTP / MAIL opérationnels
+✔ Accès aux ressources via noms de domaine
+✔ Infrastructure complète type entreprise
 
-Les PC obtiennent automatiquement une IP
-Les noms de domaine sont résolus automatiquement
-Les utilisateurs accèdent aux serveurs web via URL
-Les emails sont échangés entre machines
-Les réseaux LAN communiquent via le routeur
-🧠 Conclusion
-
-Ce projet permet de comprendre :
-
-Le fonctionnement du protocole DHCP
-Le rôle du DNS dans la résolution de noms
-Le fonctionnement d’un serveur HTTP
-L’interaction entre plusieurs services réseau
-L’importance du routage entre réseaux
 🚀 Améliorations possibles
-Ajout d’un serveur FTP
-Sécurisation du réseau (ACL)
-VLAN segmentation
-Firewall
-Simulation cloud
-Authentification utilisateurs
+🔐 Sécurité réseau (ACL / Firewall)
+🧩 VLAN segmentation
+☁️ Intégration cloud
+🔍 Monitoring réseau
+📡 Serveur FTP
+🔐 Administration SSH
 👨‍💻 Auteur
 
-Projet réalisé dans le cadre d’un TP Réseaux — Cisco Packet Tracer
+Projet réalisé dans le cadre d’un TP Réseaux avec Cisco Packet Tracer
 
 📜 Licence
 
-Projet éducatif — libre d’utilisation.
+Projet éducatif — libre d’utilisation
